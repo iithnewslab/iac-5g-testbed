@@ -15,5 +15,5 @@ interfaces:
     dns:
     - 192.0.2.6
 
-maas_regctrl_url: "http://10.9.69.190:5240/MAAS"
+maas_regctrl_url: "http://192.0.2.27:5240/MAAS"
 maas_rackctrl_registration_secret:  "c3dfc3da474fa0f9fb4b9b8ea3c54737"

@@ -19,16 +19,16 @@ $ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'targ
 ```
 
 ```
-$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.176"' -e 'target_host="natrtr"' playbooks/setup_nat_router_using_linux_kernel.yml
+$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.36"' -e 'target_host="natrtr"' playbooks/setup_nat_router_using_linux_kernel.yml
 ```
 
 ```
-$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="coresw"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.176"' playbooks/setup_core_router_using_linux_kernel.yml
+$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="coresw"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.36"' playbooks/setup_core_router_using_linux_kernel.yml
 ```
 
 
 ```
-$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="dnssrv"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.176"' playbooks/setup_dns_server_bind9.yml
+$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="dnssrv"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.36"' playbooks/setup_dns_server_bind9.yml
 ```
 
 
@@ -44,12 +44,12 @@ $ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'targ
 
 To setup MAAS region controller in a given target
 ```
-$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="maas-regctrl"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.176"' playbooks/setup_maas_regctrl.yml
+$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="maas-regctrl"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.36"' playbooks/setup_maas_regctrl.yml
 ```
 
 To setup MAAS rack controller in a given target
 ```
-$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="maas-rackctrl"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.176"' playbooks/setup_maas_rackctrl.yml
+$ ansible-playbook -i ~/iac-iith-newslab-5g-testbed/inventory/hosts.yml -e 'target_host="maas-rackctrl"' -e 'ansible_ssh_common_args="-o ProxyJump=maruthisi@10.9.64.36"' playbooks/setup_maas_rackctrl.yml
 ```
 
 To setup a test VM which gets IP address from MAAS
